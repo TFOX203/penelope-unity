@@ -517,6 +517,7 @@ GameObject:
   - component: {fileID: 1113695886}
   - component: {fileID: 1113695888}
   - component: {fileID: 1113695887}
+  - component: {fileID: 1113695889}
   m_Layer: 0
   m_Name: Player
   m_TagString: Untagged
@@ -684,6 +685,18 @@ CircleCollider2D:
   m_CompositeOrder: 0
   m_Offset: {x: 0.009610176, y: 0}
   m_Radius: 0.5353
+--- !u!114 &1113695889
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1113695883}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4427d914b2e63bc44b7872ff088f3cd6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerController
 --- !u!1 &1167446145
 GameObject:
   m_ObjectHideFlags: 0
