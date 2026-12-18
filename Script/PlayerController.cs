@@ -8,13 +8,16 @@ public class PlayerController : MonoBehaviour
 
     private float verticalSpeed = 0;
 
-    private float horizontalSpeed = 0;
+    private float horizontalSpeed = 10;
 
     private Animator animator;
 
     private Rigidbody2D rb;
 
     private InputSystemActions playerActions;
+    [SerializeField]
+
+    private float jumpSpeed = 6;
 
     private void Awake()
     {
@@ -55,8 +58,12 @@ public class PlayerController : MonoBehaviour
 
         if (jumpButtonPressed)
         {
-            rb.linearVelocityY = 5;
+            rb.linearVelocityY = jumpSpeed;
         }
+        Vector2 movement = playerActions.Player.Move.ReadValue<Vector2>();
+        float inputX = movement.x;
+        rb.linearVelocity = new Vector2(inputX *horizontalSpeed, rb.linearVelocity.y);
+        Debug.Log("Movement = " + movement);
         
     }
 }
